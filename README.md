@@ -1,6 +1,6 @@
 # Hi, I'm Mina Magdy Bushra 👋
 
-**Software Engineer** building scalable backend services, RESTful APIs, and full-stack web applications in production.
+**Software Engineer** building full-stack web applications and scalable backend APIs.
 
 - 🔭 Currently working as a **Full Stack Developer (.NET & Angular)** at **BI-Technologies**, building **ASP.NET Core microservices**, **OData** endpoints, **Refit** service integrations, and **Angular** applications.
 - 🎓 B.Sc. in Computer Science (Honors, 1st in Department) — Fayoum University.
